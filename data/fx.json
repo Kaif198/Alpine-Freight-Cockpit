@@ -2,7 +2,7 @@
   "meta": {
     "source_name": "European Central Bank",
     "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml?cb2af92b4b962bb8feefc7c75f2213f4",
-    "fetched_at": "2026-12-06T14:44:49.863091+00:00",
+    "fetched_at": "2026-12-07T17:38:37.875498+00:00",
     "is_synthetic": false,
     "schema_version": "1.0",
     "expected_refresh_days": 3,
@@ -11,148 +11,148 @@
   "records": [
     {
       "currency": "USD",
-      "date": "2026-12-04",
-      "per_eur": 1.0801
+      "date": "2026-12-07",
+      "per_eur": 1.0865
     },
     {
       "currency": "JPY",
-      "date": "2026-12-04",
-      "per_eur": 173.95
+      "date": "2026-12-07",
+      "per_eur": 174.31
     },
     {
       "currency": "CZK",
-      "date": "2026-12-04",
-      "per_eur": 24.398
+      "date": "2026-12-07",
+      "per_eur": 24.387
     },
     {
       "currency": "DKK",
-      "date": "2026-12-04",
-      "per_eur": 7.4731
+      "date": "2026-12-07",
+      "per_eur": 7.4734
     },
     {
       "currency": "GBP",
-      "date": "2026-12-04",
-      "per_eur": 0.83413
+      "date": "2026-12-07",
+      "per_eur": 0.8367
     },
     {
       "currency": "HUF",
-      "date": "2026-12-04",
-      "per_eur": 369.65
+      "date": "2026-12-07",
+      "per_eur": 369.35
     },
     {
       "currency": "PLN",
-      "date": "2026-12-04",
-      "per_eur": 4.449
+      "date": "2026-12-07",
+      "per_eur": 4.43
     },
     {
       "currency": "RON",
-      "date": "2026-12-04",
-      "per_eur": 5.3496
+      "date": "2026-12-07",
+      "per_eur": 5.3491
     },
     {
       "currency": "SEK",
-      "date": "2026-12-04",
-      "per_eur": 11.236
+      "date": "2026-12-07",
+      "per_eur": 11.214
     },
     {
       "currency": "CHF",
-      "date": "2026-12-04",
-      "per_eur": 0.9223
+      "date": "2026-12-07",
+      "per_eur": 0.9259
     },
     {
       "currency": "ISK",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "per_eur": 137.0
     },
     {
       "currency": "NOK",
-      "date": "2026-12-04",
-      "per_eur": 10.7485
+      "date": "2026-12-07",
+      "per_eur": 10.744
     },
     {
       "currency": "TRY",
-      "date": "2026-12-04",
-      "per_eur": 55.082
+      "date": "2026-12-07",
+      "per_eur": 55.4345
     },
     {
       "currency": "AUD",
-      "date": "2026-12-04",
-      "per_eur": 1.6444
+      "date": "2026-12-07",
+      "per_eur": 1.6482
     },
     {
       "currency": "BRL",
-      "date": "2026-12-04",
-      "per_eur": 6.1604
+      "date": "2026-12-07",
+      "per_eur": 6.1798
     },
     {
       "currency": "CAD",
-      "date": "2026-12-04",
-      "per_eur": 1.5412
+      "date": "2026-12-07",
+      "per_eur": 1.5447
     },
     {
       "currency": "CNY",
-      "date": "2026-12-04",
-      "per_eur": 7.2049
+      "date": "2026-12-07",
+      "per_eur": 7.2423
     },
     {
       "currency": "HKD",
-      "date": "2026-12-04",
-      "per_eur": 8.4613
+      "date": "2026-12-07",
+      "per_eur": 8.5116
     },
     {
       "currency": "IDR",
-      "date": "2026-12-04",
-      "per_eur": 19880.54
+      "date": "2026-12-07",
+      "per_eur": 19963.79
     },
     {
       "currency": "ILS",
-      "date": "2026-12-04",
-      "per_eur": 3.5488
+      "date": "2026-12-07",
+      "per_eur": 3.582
     },
     {
       "currency": "INR",
-      "date": "2026-12-04",
-      "per_eur": 100.427
+      "date": "2026-12-07",
+      "per_eur": 100.751
     },
     {
       "currency": "KRW",
-      "date": "2026-12-04",
-      "per_eur": 1425.57
+      "date": "2026-12-07",
+      "per_eur": 1425.84
     },
     {
       "currency": "MXN",
-      "date": "2026-12-04",
-      "per_eur": 21.3902
+      "date": "2026-12-07",
+      "per_eur": 21.5174
     },
     {
       "currency": "MYR",
-      "date": "2026-12-04",
-      "per_eur": 4.5235
+      "date": "2026-12-07",
+      "per_eur": 4.5231
     },
     {
       "currency": "NZD",
-      "date": "2026-12-04",
-      "per_eur": 2.0117
+      "date": "2026-12-07",
+      "per_eur": 2.0119
     },
     {
       "currency": "PHP",
-      "date": "2026-12-04",
-      "per_eur": 69.213
+      "date": "2026-12-07",
+      "per_eur": 69.724
     },
     {
       "currency": "SGD",
-      "date": "2026-12-04",
-      "per_eur": 1.4002
+      "date": "2026-12-07",
+      "per_eur": 1.4051
     },
     {
       "currency": "THB",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "per_eur": 36.783
     },
     {
       "currency": "ZAR",
-      "date": "2026-12-04",
-      "per_eur": 18.889
+      "date": "2026-12-07",
+      "per_eur": 18.9007
     }
   ]
 }
