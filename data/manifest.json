@@ -1,26 +1,26 @@
 {
   "diesel": {
     "status": "fresh",
-    "fetched_at": "2026-12-20T11:15:37.108200+00:00",
+    "fetched_at": "2026-12-21T13:37:46.241909+00:00",
     "source_url": "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
     "record_count": 216,
-    "checked_at": "2026-12-20T11:15:37.109576+00:00",
+    "checked_at": "2026-12-21T13:37:46.243938+00:00",
     "error": null
   },
   "fx": {
     "status": "fresh",
-    "fetched_at": "2026-12-20T11:15:42.545677+00:00",
+    "fetched_at": "2026-12-21T13:37:51.638664+00:00",
     "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml?cb2af92b4b962bb8feefc7c75f2213f4",
     "record_count": 29,
-    "checked_at": "2026-12-20T11:15:42.546207+00:00",
+    "checked_at": "2026-12-21T13:37:51.639157+00:00",
     "error": null
   },
   "freight": {
     "status": "fresh",
-    "fetched_at": "2026-12-20T11:15:45.130651+00:00",
+    "fetched_at": "2026-12-21T13:37:54.074937+00:00",
     "source_url": "https://data.bts.gov/api/v3/views/bw6n-ddqk/query.json",
     "record_count": 27,
-    "checked_at": "2026-12-20T11:15:45.131334+00:00",
+    "checked_at": "2026-12-21T13:37:54.075467+00:00",
     "error": null
   },
   "lanes": {
