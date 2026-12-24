@@ -2,53 +2,13 @@
   "meta": {
     "source_name": "European Commission Weekly Oil Bulletin",
     "source_url": "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
-    "fetched_at": "2026-12-23T12:45:44.486099+00:00",
+    "fetched_at": "2026-12-24T12:51:32.597355+00:00",
     "is_synthetic": false,
     "schema_version": "1.0",
     "expected_refresh_days": 7,
     "note": ""
   },
   "records": [
-    {
-      "country": "AT",
-      "date": "2026-06-15",
-      "eur_per_litre": 1.82
-    },
-    {
-      "country": "CZ",
-      "date": "2026-06-15",
-      "eur_per_litre": 1.5663878075043485
-    },
-    {
-      "country": "DE",
-      "date": "2026-06-15",
-      "eur_per_litre": 1.795
-    },
-    {
-      "country": "FR",
-      "date": "2026-06-15",
-      "eur_per_litre": 1.99528
-    },
-    {
-      "country": "HU",
-      "date": "2026-06-15",
-      "eur_per_litre": 1.7724827187377035
-    },
-    {
-      "country": "IT",
-      "date": "2026-06-15",
-      "eur_per_litre": 2.0046500000000003
-    },
-    {
-      "country": "NL",
-      "date": "2026-06-15",
-      "eur_per_litre": 2.10194
-    },
-    {
-      "country": "PL",
-      "date": "2026-06-15",
-      "eur_per_litre": 1.4730650585050689
-    },
     {
       "country": "AT",
       "date": "2026-06-22",
@@ -1088,6 +1048,46 @@
       "country": "PL",
       "date": "2026-12-14",
       "eur_per_litre": 1.5157404636749932
+    },
+    {
+      "country": "AT",
+      "date": "2026-12-21",
+      "eur_per_litre": 1.893
+    },
+    {
+      "country": "CZ",
+      "date": "2026-12-21",
+      "eur_per_litre": 1.5929116818423095
+    },
+    {
+      "country": "DE",
+      "date": "2026-12-21",
+      "eur_per_litre": 2.078
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-21",
+      "eur_per_litre": 1.89189
+    },
+    {
+      "country": "HU",
+      "date": "2026-12-21",
+      "eur_per_litre": 1.7909269892741304
+    },
+    {
+      "country": "IT",
+      "date": "2026-12-21",
+      "eur_per_litre": 2.13164
+    },
+    {
+      "country": "NL",
+      "date": "2026-12-21",
+      "eur_per_litre": 2.04903
+    },
+    {
+      "country": "PL",
+      "date": "2026-12-21",
+      "eur_per_litre": 1.5162943527523147
     }
   ]
 }
